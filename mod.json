@@ -1,7 +1,30 @@
 {
     "modId": "worker_fix_1",
-    "revision": 1,
-    "severityAdd": "None",
-    "severityRemove": "None",
+    "revision": 2,
+    "preRunScript": "",
+    "runScript": "worker_fix_1::/mod.script@runFn",
+    "postRunScript": "",
+    "dependencies": null,
+    "incompatibilities": null,
+    "params": [
+        {
+            "key": "workerFix.destinationWeight",
+            "name": "worker-fix-weight-name",
+            "tooltip": "worker-fix-weight-tooltip",
+            "uiType": "ComboBox",
+            "values": [
+                "worker-fix-weight-2",
+                "worker-fix-weight-4",
+                "worker-fix-weight-8",
+                "worker-fix-weight-16"
+            ],
+            "numbers": [2.0, 4.0, 8.0, 16.0],
+            "defaultIndex": 2,
+            "yearFrom": 0,
+            "yearTo": 0
+        }
+    ],
+    "severityAdd": "Warning",
+    "severityRemove": "Warning",
     "cosmetic": false
 }
