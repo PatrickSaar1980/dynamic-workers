@@ -1,12 +1,12 @@
 {
     "name": "Dynamic Workers",
-    "summary": "Four worker places per built plot; boost needs one worker arrival per plot.",
-    "description": "Industrial worker capacity is based on currently built field plots: four worker places per plot. The productivity boost requires 25% of that capacity, equivalent to one worker arrival per built plot. Capacity is recalculated when plots are added or removed. Worker arrival history keeps up to 40 entries.\n\n![In-game example of the worker booster threshold](https://raw.githubusercontent.com/PatrickSaar1980/dynamic-workers/main/screenshots/booster-example.png)",
+    "summary": "In the shown industries, two worker arrivals per visible plot meet the booster threshold.",
+    "description": "Worker capacity is recalculated from active field slots at four worker places per slot. The productivity boost requires 25% of that capacity. In the shown industries, this works out to two worker arrivals per visible plot. Adding or removing plots recalculates capacity. Worker arrival history keeps up to 40 entries.\n\n![Worker booster example](https://raw.githubusercontent.com/PatrickSaar1980/dynamic-workers/main/screenshots/booster-example.png)\n\n![Livestock industry booster example](https://raw.githubusercontent.com/PatrickSaar1980/dynamic-workers/main/screenshots/livestock-booster-example.png)",
     "localization": {
         "de": {
             "name": "Dynamische Arbeiter",
-            "summary": "Vier Arbeiterplätze je Parzelle; Booster ab einer Arbeiterankunft je Parzelle.",
-            "description": "Die Arbeiterkapazität richtet sich nach den tatsächlich gebauten Feldparzellen: vier Arbeiterplätze je Parzelle. Der Produktivitäts-Booster benötigt 25 Prozent dieser Kapazität – das entspricht einer Arbeiterankunft je gebauter Parzelle. Beim Hinzufügen oder Entfernen einer Parzelle wird die Kapazität neu berechnet. Die Arbeiterankunftshistorie speichert bis zu 40 Einträge.\n\n![Beispiel für die Arbeiter-Booster-Schwelle im Spiel](https://raw.githubusercontent.com/PatrickSaar1980/dynamic-workers/main/screenshots/booster-example.png)"
+            "summary": "In den gezeigten Industrien reichen zwei Arbeiterankünfte je sichtbarer Parzelle für den Booster.",
+            "description": "Die Arbeiterkapazität wird anhand der aktiven Feld-Slots berechnet: vier Arbeiterplätze je aktivem Slot. Der Produktivitäts-Booster benötigt 25 Prozent dieser Kapazität. In den gezeigten Industrien entspricht das zwei Arbeiterankünften je sichtbarer Parzelle. Beim Hinzufügen oder Entfernen von Parzellen wird die Kapazität neu berechnet. Die Arbeiterankunftshistorie speichert bis zu 40 Einträge.\n\n![Beispiel für den Arbeiter-Booster](https://raw.githubusercontent.com/PatrickSaar1980/dynamic-workers/main/screenshots/booster-example.png)\n\n![Beispiel für den Viehzuchtbetrieb](https://raw.githubusercontent.com/PatrickSaar1980/dynamic-workers/main/screenshots/livestock-booster-example.png)"
         }
     },
     "authors": [
