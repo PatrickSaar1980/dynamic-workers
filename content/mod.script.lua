@@ -2,50 +2,43 @@ function data()
     return {
         runFn = function(captureParams, configDict, allModParams)
             addModifier("loadScript", function(fileName, scriptData)
-                if type(fileName) == "string"
-                    and string.find(fileName, "industryutil%.lua") ~= nil
-                    and type(scriptData) == "table"
-                    and type(scriptData.makeIndustryUpdateFn) == "function" then
-                    local originalMakeIndustryUpdateFn = scriptData.makeIndustryUpdateFn
+                if type(scriptData) == "table"
+                    and type(scriptData.updateFn) == "function" then
+                    local originalUpdateFn = scriptData.updateFn
 
-                    scriptData.makeIndustryUpdateFn = function(generatedData)
-                        local originalUpdateFn =
-                            originalMakeIndustryUpdateFn(generatedData)
+                    scriptData.updateFn = function(captureParams, params)
+                        local result = originalUpdateFn(captureParams, params)
+                        local fieldConfig =
+                            captureParams
+                            and captureParams.fieldConfig
+                        local modules =
+                            params
+                            and params.modules
 
-                        return function(captureParams, params)
-                            local result = originalUpdateFn(captureParams, params)
-                            local fieldConfig =
-                                captureParams
-                                and captureParams.fieldConfig
-                            local modules =
-                                params
-                                and params.modules
+                        if fieldConfig
+                            and type(fieldConfig.fields) == "table"
+                            and type(modules) == "table"
+                            and type(result) == "table"
+                            and type(result.subconstructions) == "table" then
+                            local activeFieldModules = 0
+                            for _ in pairs(modules) do
+                                activeFieldModules = activeFieldModules + 1
+                            end
 
-                            if fieldConfig
-                                and fieldConfig.fields
-                                and type(modules) == "table"
-                                and type(result) == "table"
-                                and type(result.subconstructions) == "table" then
-                                local activeFieldModules = 0
-                                for _ in pairs(modules) do
-                                    activeFieldModules = activeFieldModules + 1
-                                end
-
-                                for _, subconstruction in ipairs(result.subconstructions) do
-                                    if type(subconstruction) == "table" then
-                                        local personCapacity =
-                                            subconstruction.personCapacity
-                                        if personCapacity
-                                            and personCapacity.type == "INDUSTRIAL" then
-                                            personCapacity.capacity =
-                                                activeFieldModules * 4
-                                        end
+                            for _, subconstruction in ipairs(result.subconstructions) do
+                                if type(subconstruction) == "table" then
+                                    local personCapacity =
+                                        subconstruction.personCapacity
+                                    if personCapacity
+                                        and personCapacity.type == "INDUSTRIAL" then
+                                        personCapacity.capacity =
+                                            activeFieldModules * 4
                                     end
                                 end
                             end
-
-                            return result
                         end
+
+                        return result
                     end
                 end
 
