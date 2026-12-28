@@ -1,12 +1,12 @@
 {
     "name": "Dynamic Workers",
     "summary": "Four worker places per built plot; boost needs one worker arrival per plot.",
-    "description": "Industrial worker capacity is based on currently built field plots: four worker places per plot. The productivity boost requires 25% of that capacity, equivalent to one worker arrival per built plot. Capacity is recalculated when plots are added or removed. Worker arrival history keeps up to 40 entries.",
+    "description": "Industrial worker capacity is based on currently built field plots: four worker places per plot. The productivity boost requires 25% of that capacity, equivalent to one worker arrival per built plot. Capacity is recalculated when plots are added or removed. Worker arrival history keeps up to 40 entries.\n\n![In-game example of the worker booster threshold](https://raw.githubusercontent.com/PatrickSaar1980/dynamic-workers/main/screenshots/booster-example.png)",
     "localization": {
         "de": {
             "name": "Dynamische Arbeiter",
             "summary": "Vier Arbeiterplätze je Parzelle; Booster ab einer Arbeiterankunft je Parzelle.",
-            "description": "Die Arbeiterkapazität richtet sich nach den tatsächlich gebauten Feldparzellen: vier Arbeiterplätze je Parzelle. Der Produktivitäts-Booster benötigt 25 Prozent dieser Kapazität – das entspricht einer Arbeiterankunft je gebauter Parzelle. Beim Hinzufügen oder Entfernen einer Parzelle wird die Kapazität neu berechnet. Die Arbeiterankunftshistorie speichert bis zu 40 Einträge."
+            "description": "Die Arbeiterkapazität richtet sich nach den tatsächlich gebauten Feldparzellen: vier Arbeiterplätze je Parzelle. Der Produktivitäts-Booster benötigt 25 Prozent dieser Kapazität – das entspricht einer Arbeiterankunft je gebauter Parzelle. Beim Hinzufügen oder Entfernen einer Parzelle wird die Kapazität neu berechnet. Die Arbeiterankunftshistorie speichert bis zu 40 Einträge.\n\n![Beispiel für die Arbeiter-Booster-Schwelle im Spiel](https://raw.githubusercontent.com/PatrickSaar1980/dynamic-workers/main/screenshots/booster-example.png)"
         }
     },
     "authors": [
