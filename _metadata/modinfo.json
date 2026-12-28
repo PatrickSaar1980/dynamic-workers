@@ -1,12 +1,12 @@
 {
     "name": "Dynamic Workers",
-    "summary": "In the shown industries, two worker arrivals per visible plot meet the booster threshold.",
-    "description": "Worker capacity is recalculated from active field slots at four worker places per slot. The productivity boost requires 25% of that capacity. In the shown industries, this works out to two worker arrivals per visible plot. Adding or removing plots recalculates capacity. Worker arrival history keeps up to 40 entries.",
+    "summary": "Dynamische Arbeiterkapazität; zwei Arbeiterankünfte je sichtbarer Parzelle für den Booster.",
+    "description": "Die Arbeiterkapazität wird anhand der tatsächlich belegten Feld-Slots dynamisch angepasst und bei Änderungen der Parzellen neu berechnet. In den gezeigten Industrien sind für den Booster zwei Arbeiterankünfte je sichtbarer Parzelle nötig. Gezählt werden Ankünfte innerhalb der letzten zwei Spieljahre, nicht gleichzeitig beschäftigte Arbeiter. Die Historie speichert bis zu 40 Einträge.",
     "localization": {
         "de": {
             "name": "Dynamische Arbeiter",
-            "summary": "In den gezeigten Industrien reichen zwei Arbeiterankünfte je sichtbarer Parzelle für den Booster.",
-            "description": "Die Arbeiterkapazität wird anhand der aktiven Feld-Slots berechnet: vier Arbeiterplätze je aktivem Slot. Der Produktivitäts-Booster benötigt 25 Prozent dieser Kapazität. In den gezeigten Industrien entspricht das zwei Arbeiterankünften je sichtbarer Parzelle. Beim Hinzufügen oder Entfernen von Parzellen wird die Kapazität neu berechnet. Die Arbeiterankunftshistorie speichert bis zu 40 Einträge."
+            "summary": "Dynamische Arbeiterkapazität; zwei Arbeiterankünfte je sichtbarer Parzelle für den Booster.",
+            "description": "Die Arbeiterkapazität wird anhand der tatsächlich belegten Feld-Slots dynamisch angepasst und bei Änderungen der Parzellen neu berechnet. In den gezeigten Industrien sind für den Booster zwei Arbeiterankünfte je sichtbarer Parzelle nötig. Gezählt werden Ankünfte innerhalb der letzten zwei Spieljahre, nicht gleichzeitig beschäftigte Arbeiter. Die Historie speichert bis zu 40 Einträge."
         }
     },
     "authors": [
