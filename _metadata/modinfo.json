@@ -1,12 +1,12 @@
 {
     "name": "Worker Fix 1",
-    "summary": "Raises industry worker capacity and worker history to 40.",
-    "description": "Industrial construction definitions receive a worker capacity of 40. The industry worker visitor history retains up to 40 recent workers.",
+    "summary": "Raises worker capacity and history to 40; booster starts at 10 workers.",
+    "description": "Industrial construction definitions receive a worker capacity of 40. The worker boost starts at 25 percent (10 workers), and visitor history retains up to 40 recent workers.",
     "localization": {
         "de": {
             "name": "Arbeiter-Fix 1",
-            "summary": "Erhöht Industriearbeitsplätze und die Arbeiter-Historie auf 40.",
-            "description": "Industriearbeitsplätze erhalten eine Kapazität von 40. Die Besucher-Historie behält bis zu 40 aktuelle Arbeiter."
+            "summary": "40 Arbeitsplätze, Booster ab 10 Arbeitern und Historie mit 40 Einträgen.",
+            "description": "Industriearbeitsplätze erhalten eine Kapazität von 40. Der Booster greift ab 25 Prozent (10 Arbeiter); die Besucher-Historie behält bis zu 40 aktuelle Arbeiter."
         }
     },
     "authors": [

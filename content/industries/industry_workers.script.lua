@@ -1,6 +1,8 @@
 local entity_util = ug_require "::/scripts/entity_util.tl"
 local industry_productivity_util = ug_require "::/industries/industry_productivity_util.tl"
 
+industry_productivity_util.RequiredWorkersFractionForBoost = 0.25
+
 local KeepHistoryCount = 40
 
 local updateIndustryProductivity = function(entity, numVisitors)
