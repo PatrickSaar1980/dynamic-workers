@@ -53,11 +53,11 @@ function data()
                     and type(gameScriptData) == "table" then
                     if type(gameScriptData.updateScript) == "table" then
                         gameScriptData.updateScript.fileName =
-                            "worker_fix_1::/industries/industry_workers.script@update"
+                            "dynamic_workers::/industries/industry_workers.script@update"
                     end
                     if type(gameScriptData.handleEventScript) == "table" then
                         gameScriptData.handleEventScript.fileName =
-                            "worker_fix_1::/industries/industry_workers.script@handleEvent"
+                            "dynamic_workers::/industries/industry_workers.script@handleEvent"
                     end
                 end
                 return gameScriptData
