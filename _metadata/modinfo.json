@@ -1,7 +1,7 @@
 {
     "name": "Worker Fix 1",
     "summary": "Changes industry worker capacity to 40 and the worker boost threshold to 25 percent.",
-    "description": "Industrial workplaces receive a capacity of 40 and the production worker boost requires 25 percent of the capacity. This mod does not change worker destination selection.",
+    "description": "Industrial construction definitions receive a worker capacity of 40. The worker boost threshold is changed to 25 percent of the capacity.",
     "localization": {
         "de": {
             "name": "Arbeiter-Fix 1",

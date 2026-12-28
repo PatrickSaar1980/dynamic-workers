@@ -1,30 +1,27 @@
 function data()
     return {
         runFn = function(captureParams, configDict, allModParams)
-            addModifier("loadScript", function(fileName, scriptData)
-                if type(scriptData) == "table" then
-                    if scriptData.makeIndustryUpdateFn ~= nil
-                        and type(scriptData.makeIndustryUpdateFn) == "function" then
-                    local originalMakeIndustryUpdateFn = scriptData.makeIndustryUpdateFn
-
-                    scriptData.makeIndustryUpdateFn = function(generatedData)
-                        local originalUpdateFn = originalMakeIndustryUpdateFn(generatedData)
-                        return function(updateCaptureParams, updateParams)
-                            local result = originalUpdateFn(updateCaptureParams, updateParams)
-                            if type(result) == "table" and type(result.subconstructions) == "table" then
-                                for _, subconstruction in ipairs(result.subconstructions) do
-                                    if type(subconstruction) == "table"
-                                        and type(subconstruction.personCapacity) == "table"
-                                        and subconstruction.personCapacity.type == "INDUSTRIAL" then
-                                        subconstruction.personCapacity.capacity = 40
-                                    end
-                                end
-                            end
-                            return result
-                        end
-                    end
+            local setIndustrialCapacity = function(value)
+                if type(value) ~= "table" then
+                    return
                 end
 
+                for key, child in pairs(value) do
+                    if key == "industrialCapacity" and type(child) == "number" then
+                        value[key] = 40
+                    elseif type(child) == "table" then
+                        setIndustrialCapacity(child)
+                    end
+                end
+            end
+
+            addModifier("loadConstruction", function(fileName, constructionData)
+                setIndustrialCapacity(constructionData)
+                return constructionData
+            end)
+
+            addModifier("loadScript", function(fileName, scriptData)
+                if type(scriptData) == "table" then
                     if scriptData.RequiredWorkersFractionForBoost ~= nil then
                         scriptData.RequiredWorkersFractionForBoost = 0.25
                     end
