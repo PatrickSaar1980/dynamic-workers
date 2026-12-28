@@ -1,18 +1,1 @@
-{
-    "en": {
-        "worker-fix-weight-name": "Industry Worker Destination Weight",
-        "worker-fix-weight-tooltip": "Higher values make industrial workplaces more attractive to worker target selection.",
-        "worker-fix-weight-2": "2.0 (base game)",
-        "worker-fix-weight-4": "4.0",
-        "worker-fix-weight-8": "8.0 (recommended test)",
-        "worker-fix-weight-16": "16.0"
-    },
-    "de": {
-        "worker-fix-weight-name": "Gewicht industrieller Arbeitsziele",
-        "worker-fix-weight-tooltip": "Höhere Werte machen industrielle Arbeitsplätze attraktiver für die Arbeiter-Zielwahl.",
-        "worker-fix-weight-2": "2.0 (Basisspiel)",
-        "worker-fix-weight-4": "4.0",
-        "worker-fix-weight-8": "8.0 (empfohlener Test)",
-        "worker-fix-weight-16": "16.0"
-    }
-}
+{}

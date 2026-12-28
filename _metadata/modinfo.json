@@ -1,12 +1,12 @@
 {
     "name": "Worker Fix 1",
-    "summary": "Strengthens industrial worker destinations in Transport Fever 3.",
-    "description": "A configurable script mod that raises the destination weight used by industrial workplaces. It is intended to counter the late-game decline in workers assigned to industries.",
+    "summary": "Changes industry worker capacity to 40 and the worker boost threshold to 25 percent.",
+    "description": "Industrial workplaces receive a capacity of 40 and the production worker boost requires 25 percent of the capacity. This mod does not change worker destination selection.",
     "localization": {
         "de": {
             "name": "Arbeiter-Fix 1",
-            "summary": "Stärkt industrielle Arbeitsplätze als Arbeiterziele in Transport Fever 3.",
-            "description": "Ein konfigurierbarer Script-Mod, der das Zielgewicht industrieller Arbeitsplätze erhöht. Damit soll der Rückgang zugeteilter Arbeiter in späteren Spielständen abgefedert werden."
+            "summary": "Setzt 40 Industriearbeitsplätze und eine Booster-Schwelle von 25 Prozent.",
+            "description": "Industriearbeitsplätze erhalten eine Kapazität von 40. Der Produktions-Booster benötigt 25 Prozent der Kapazität. Die Arbeiter-Zielwahl wird nicht verändert."
         }
     },
     "authors": [

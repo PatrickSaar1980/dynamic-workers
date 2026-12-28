@@ -1,15 +1,10 @@
 function data()
     return {
         runFn = function(captureParams, configDict, allModParams)
-            local modParams = allModParams and allModParams[getCurrentModId()]
-            local destinationWeight = 8.0
-            if modParams and modParams["workerFix.destinationWeight"] ~= nil then
-                destinationWeight = modParams["workerFix.destinationWeight"]
-            end
-
             addModifier("loadScript", function(fileName, scriptData)
-                if type(scriptData) == "table"
-                    and type(scriptData.makeIndustryUpdateFn) == "function" then
+                if type(scriptData) == "table" then
+                    if scriptData.makeIndustryUpdateFn ~= nil
+                        and type(scriptData.makeIndustryUpdateFn) == "function" then
                     local originalMakeIndustryUpdateFn = scriptData.makeIndustryUpdateFn
 
                     scriptData.makeIndustryUpdateFn = function(generatedData)
@@ -21,12 +16,17 @@ function data()
                                     if type(subconstruction) == "table"
                                         and type(subconstruction.personCapacity) == "table"
                                         and subconstruction.personCapacity.type == "INDUSTRIAL" then
-                                        subconstruction.personCapacity.destinationWeight = destinationWeight
+                                        subconstruction.personCapacity.capacity = 40
                                     end
                                 end
                             end
                             return result
                         end
+                    end
+                end
+
+                    if scriptData.RequiredWorkersFractionForBoost ~= nil then
+                        scriptData.RequiredWorkersFractionForBoost = 0.25
                     end
                 end
 

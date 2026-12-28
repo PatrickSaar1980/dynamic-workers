@@ -1,25 +1,21 @@
 # Worker Fix 1
 
-A Transport Fever 3 script mod that strengthens industrial workplaces as worker
-destinations. It is intended to counter the late-game decline in workers
-assigned to industries.
+A Transport Fever 3 script mod that changes the worker boost rules for
+industrial workplaces.
 
 ## Mechanism
 
-The mod wraps the base game's `makeIndustryUpdateFn` function. When an industry
-construction is generated, the resulting industrial `personCapacity` receives
-a configurable `destinationWeight` instead of the base game's fixed value `2.0`.
+The mod wraps the base game's industry construction update function and changes
+industrial `personCapacity` entries:
 
-Available weights:
+- Worker capacity: 40 instead of 20
+- Worker boost threshold: 25 percent instead of 50 percent
 
-- 2.0 (base game default)
-- 4.0
-- 8.0 (default)
-- 16.0
+With these values, 10 workers are sufficient for the industry worker boost
+instead of 20 at a 40-workplace industry.
 
-The mod does not change worker arrival logs or the 50 percent boost threshold.
-It only makes industrial destinations more attractive to the engine's existing
-worker target selection.
+The mod does not change worker destination selection, station catchments,
+arrival history, or the existing worker visitor time window.
 
 ## Installation
 
@@ -28,10 +24,9 @@ through the in-game mod manager.
 
 ## Testing
 
-1. Use a comparable save before and after the change.
-2. Compare industries in Worker Diagnostics.
-3. Record assigned workers and arrived workers.
-4. Start with weight 8.0, then test 4.0 or 16.0 if needed.
+1. Start a new game or rebuild affected industries.
+2. Verify that the industry window reports 40 workplaces.
+3. Confirm that 10 arriving workers activate the person-capacity boost.
 
 ## Authors
 
