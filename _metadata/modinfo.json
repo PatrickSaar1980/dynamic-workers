@@ -1,12 +1,12 @@
 {
     "name": "Worker Fix 1",
-    "summary": "Changes industry worker capacity to 40 and the worker boost threshold to 25 percent.",
-    "description": "Industrial construction definitions receive a worker capacity of 40. The worker boost threshold is changed to 25 percent of the capacity.",
+    "summary": "Raises industry worker capacity and worker history to 40.",
+    "description": "Industrial construction definitions receive a worker capacity of 40. The industry worker visitor history retains up to 40 recent workers.",
     "localization": {
         "de": {
             "name": "Arbeiter-Fix 1",
-            "summary": "Setzt 40 Industriearbeitsplätze und eine Booster-Schwelle von 25 Prozent.",
-            "description": "Industriearbeitsplätze erhalten eine Kapazität von 40. Der Produktions-Booster benötigt 25 Prozent der Kapazität. Die Arbeiter-Zielwahl wird nicht verändert."
+            "summary": "Erhöht Industriearbeitsplätze und die Arbeiter-Historie auf 40.",
+            "description": "Industriearbeitsplätze erhalten eine Kapazität von 40. Die Besucher-Historie behält bis zu 40 aktuelle Arbeiter."
         }
     },
     "authors": [
