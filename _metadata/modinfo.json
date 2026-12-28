@@ -1,0 +1,22 @@
+{
+    "name": "Worker Fix 1",
+    "summary": "Fixes worker-related problems in Transport Fever 3.",
+    "description": "A script mod for diagnosing and fixing worker-related problems. Implementation details will be added as the targeted issue is defined.",
+    "localization": {
+        "de": {
+            "name": "Arbeiter-Fix 1",
+            "summary": "Behebt Probleme mit Arbeitern in Transport Fever 3.",
+            "description": "Ein Script-Mod zur Diagnose und Behebung von Problemen mit Arbeitern. Die Implementierungsdetails werden nach Definition des konkreten Fehlers ergänzt."
+        }
+    },
+    "authors": [
+        {
+            "name": "SaarlandSaga",
+            "role": "CREATOR"
+        }
+    ],
+    "tags": [
+        "Script Mod"
+    ],
+    "url": ""
+}
