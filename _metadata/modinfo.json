@@ -1,12 +1,12 @@
 {
     "name": "Worker Fix 1",
-    "summary": "Raises worker capacity and history to 40; booster starts at 10 workers.",
-    "description": "Industrial construction definitions receive a worker capacity of 40. The worker boost starts at 25 percent (10 workers), and visitor history retains up to 40 recent workers.",
+    "summary": "Sets worker capacity to four times built field modules.",
+    "description": "Industrial worker capacity is recalculated as four times the number of currently built field modules. The worker boost starts at 25 percent of that capacity, and visitor history retains up to 40 recent workers.",
     "localization": {
         "de": {
             "name": "Arbeiter-Fix 1",
-            "summary": "40 Arbeitsplätze, Booster ab 10 Arbeitern und Historie mit 40 Einträgen.",
-            "description": "Industriearbeitsplätze erhalten eine Kapazität von 40. Der Booster greift ab 25 Prozent (10 Arbeiter); die Besucher-Historie behält bis zu 40 aktuelle Arbeiter."
+            "summary": "Arbeiterkapazität = viermal die Zahl der gebauten Feldmodule.",
+            "description": "Die Arbeiterkapazität wird bei Änderungen der Feldmodule auf deren Anzahl mal vier neu berechnet. Der Booster greift ab 25 Prozent der Kapazität; die Besucher-Historie behält bis zu 40 aktuelle Arbeiter."
         }
     },
     "authors": [
