@@ -3,7 +3,7 @@ function data()
         runFn = function(captureParams, configDict, allModParams)
             addModifier("loadScript", function(fileName, scriptData)
                 if type(fileName) == "string"
-                    and string.find(fileName, "industries/industryutil%.lua") ~= nil
+                    and string.find(fileName, "industryutil%.lua") ~= nil
                     and type(scriptData) == "table"
                     and type(scriptData.makeIndustryUpdateFn) == "function" then
                     local originalMakeIndustryUpdateFn = scriptData.makeIndustryUpdateFn
