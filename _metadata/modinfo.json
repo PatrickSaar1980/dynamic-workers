@@ -1,12 +1,12 @@
 {
-    "name": "Worker Fix 1",
-    "summary": "Sets worker capacity to four times built field modules.",
-    "description": "Industrial worker capacity is recalculated as four times the number of currently built field modules. The worker boost starts at 25 percent of that capacity, and visitor history retains up to 40 recent workers.",
+    "name": "Dynamic Workers",
+    "summary": "Four worker places per built plot; boost needs one worker arrival per plot.",
+    "description": "Industrial worker capacity is based on currently built field plots: four worker places per plot. The productivity boost requires 25% of that capacity, equivalent to one worker arrival per built plot. Capacity is recalculated when plots are added or removed. Worker arrival history keeps up to 40 entries.",
     "localization": {
         "de": {
-            "name": "Arbeiter-Fix 1",
-            "summary": "Arbeiterkapazität = viermal die Zahl der gebauten Feldmodule.",
-            "description": "Die Arbeiterkapazität wird bei Änderungen der Feldmodule auf deren Anzahl mal vier neu berechnet. Der Booster greift ab 25 Prozent der Kapazität; die Besucher-Historie behält bis zu 40 aktuelle Arbeiter."
+            "name": "Dynamische Arbeiter",
+            "summary": "Vier Arbeiterplätze je Parzelle; Booster ab einer Arbeiterankunft je Parzelle.",
+            "description": "Die Arbeiterkapazität richtet sich nach den tatsächlich gebauten Feldparzellen: vier Arbeiterplätze je Parzelle. Der Produktivitäts-Booster benötigt 25 Prozent dieser Kapazität – das entspricht einer Arbeiterankunft je gebauter Parzelle. Beim Hinzufügen oder Entfernen einer Parzelle wird die Kapazität neu berechnet. Die Arbeiterankunftshistorie speichert bis zu 40 Einträge."
         }
     },
     "authors": [

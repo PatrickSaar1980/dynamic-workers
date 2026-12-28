@@ -20,9 +20,11 @@ function data()
                             and type(modules) == "table"
                             and type(result) == "table"
                             and type(result.subconstructions) == "table" then
-                            local activeFieldModules = 0
-                            for _ in pairs(modules) do
-                                activeFieldModules = activeFieldModules + 1
+                            local activeFieldParcels = 0
+                            for slotId = 1, #fieldConfig.fields do
+                                if modules[slotId] ~= nil then
+                                    activeFieldParcels = activeFieldParcels + 1
+                                end
                             end
 
                             for _, subconstruction in ipairs(result.subconstructions) do
@@ -32,7 +34,7 @@ function data()
                                     if personCapacity
                                         and personCapacity.type == "INDUSTRIAL" then
                                         personCapacity.capacity =
-                                            activeFieldModules * 4
+                                            activeFieldParcels * 4
                                     end
                                 end
                             end
