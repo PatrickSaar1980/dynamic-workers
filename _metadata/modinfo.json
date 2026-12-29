@@ -1,7 +1,7 @@
 {
     "name": "Dynamic Workers",
     "summary": "Dynamische Arbeiterkapazität; zwei Arbeiterankünfte je sichtbarer Parzelle für den Booster.",
-    "description": "Die Arbeiterkapazität wird anhand der tatsächlich belegten Feld-Slots dynamisch angepasst und bei Änderungen der Parzellen neu berechnet. In den gezeigten Industrien sind für den Booster zwei Arbeiterankünfte je sichtbarer Parzelle nötig. Gezählt werden Ankünfte innerhalb der letzten zwei Spieljahre, nicht gleichzeitig beschäftigte Arbeiter. Die Historie speichert bis zu 40 Einträge.",
+    "description": "Die Maximalgrenze von 20 wurde aufgehoben. Bei Industrien mit Parzellen wird die Arbeiterkapazität dynamisch angepasst (4 je belegter Parzelle), für den Booster sind 2 Arbeiterankünfte je Parzelle nötig. Bei Industrien ohne Parzellen reichen 10 Arbeiterankünfte. Gezählt werden Ankünfte innerhalb der letzten zwei Spieljahre, nicht gleichzeitig beschäftigte Arbeiter.",
     "localization": {
         "de": {
             "name": "Dynamische Arbeiter",
