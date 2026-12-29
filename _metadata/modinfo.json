@@ -1,11 +1,12 @@
 {
     "name": "Dynamic Workers",
-    "summary": "Dynamische Arbeiterkapazität; Booster ab 2 Arbeitern je Parzelle in Rohstoffbetrieben, ab 10 im verarbeitenden Gewerbe.",
-    "description": "Rohstoffbetriebe (z. B. Holzfäller, Bauernhof, Viehzucht): 4 Arbeiter je belegter Parzelle, der Booster greift ab 2 Arbeitern je Parzelle. Verarbeitendes Gewerbe (z. B. Sägewerk, Stahlwerk): Die Maximalgrenze von 20 ist aufgehoben, der Booster greift ab 10 Arbeitern. Gezählt werden Arbeiter, die in den letzten zwei Spieljahren angekommen sind.",
+    "summary": "Dynamic worker capacity: booster from 2 workers per plot for raw material producers, from 10 workers for processing industries.",
+    "description": "Dynamic Workers adjusts how many workers your industries need, based on their size.\n\nRAW MATERIAL PRODUCERS\n(e.g. logging camp, farm, livestock farm)\n• 4 workers requested per occupied plot\n• Booster from 2 workers per plot\n• The demand grows as the business expands\n\nPROCESSING INDUSTRIES\n(e.g. sawmill, steel mill)\n• The maximum of 20 counted workers is lifted (now up to 40)\n• Booster from 10 workers\n\nHOW WORKERS ARE COUNTED\n• Only workers arriving by public transport line count\n• Each person counts once\n• An arrival stays valid for two game years\n\nNOTE\nThis mod replaces the base game's industry worker script. It may conflict with other mods that change the same script.",
     "localization": {
         "de": {
             "name": "Dynamische Arbeiter",
-            "summary": "Dynamische Arbeiterkapazität; Booster ab 2 Arbeitern je Parzelle in Rohstoffbetrieben, ab 10 im verarbeitenden Gewerbe."
+            "summary": "Dynamische Arbeiterkapazität: Booster ab 2 Arbeitern je Parzelle in Rohstoffbetrieben, ab 10 Arbeitern im verarbeitenden Gewerbe.",
+            "description": "Dynamic Workers passt den Arbeiterbedarf deiner Industrien an ihre Größe an.\n\nROHSTOFFBETRIEBE\n(z. B. Holzfäller, Bauernhof, Viehzucht)\n• 4 Arbeiter je belegter Parzelle werden angefordert\n• Booster ab 2 Arbeitern je Parzelle\n• Der Bedarf wächst mit dem Ausbau des Betriebs\n\nVERARBEITENDES GEWERBE\n(z. B. Sägewerk, Stahlwerk)\n• Die Maximalgrenze von 20 gezählten Arbeitern ist aufgehoben (jetzt bis zu 40)\n• Booster ab 10 Arbeitern\n\nSO WIRD GEZÄHLT\n• Nur Arbeiter, die mit einer ÖPNV-Linie ankommen\n• Jede Person zählt einmal\n• Eine Ankunft gilt zwei Spieljahre lang\n\nHINWEIS\nDie Mod ersetzt das Arbeiter-Script des Basisspiels. Mit anderen Mods, die dasselbe Script ändern, kann es zu Konflikten kommen."
         }
     },
     "authors": [
