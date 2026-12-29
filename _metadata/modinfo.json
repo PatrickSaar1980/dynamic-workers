@@ -1,11 +1,11 @@
 {
     "name": "Dynamic Workers",
-    "summary": "Dynamische Arbeiterkapazität; zwei Arbeiterankünfte je sichtbarer Parzelle für den Booster.",
-    "description": "Die Maximalgrenze von 20 wurde aufgehoben. Bei Industrien mit Parzellen wird die Arbeiterkapazität dynamisch angepasst (4 je belegter Parzelle), für den Booster sind 2 Arbeiterankünfte je Parzelle nötig. Bei Industrien ohne Parzellen reichen 10 Arbeiterankünfte. Gezählt werden Ankünfte innerhalb der letzten zwei Spieljahre, nicht gleichzeitig beschäftigte Arbeiter.",
+    "summary": "Dynamische Arbeiterkapazität; Booster ab 2 Arbeitern je Parzelle in Rohstoffbetrieben, ab 10 im verarbeitenden Gewerbe.",
+    "description": "Rohstoffbetriebe (z. B. Holzfäller, Bauernhof, Viehzucht): 4 Arbeiter je belegter Parzelle, der Booster greift ab 2 Arbeitern je Parzelle. Verarbeitendes Gewerbe (z. B. Sägewerk, Stahlwerk): Die Maximalgrenze von 20 ist aufgehoben, der Booster greift ab 10 Arbeitern. Gezählt werden Arbeiter, die in den letzten zwei Spieljahren angekommen sind.",
     "localization": {
         "de": {
             "name": "Dynamische Arbeiter",
-            "summary": "Dynamische Arbeiterkapazität; zwei Arbeiterankünfte je sichtbarer Parzelle für den Booster."
+            "summary": "Dynamische Arbeiterkapazität; Booster ab 2 Arbeitern je Parzelle in Rohstoffbetrieben, ab 10 im verarbeitenden Gewerbe."
         }
     },
     "authors": [
