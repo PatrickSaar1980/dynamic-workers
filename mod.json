@@ -1,7 +1,7 @@
 {
     "dependencies": null,
     "incompatibilities": null,
-    "modId": "dynamic_workers",
+    "modId": "dynamic_workers_2",
     "options": null,
     "params": null,
     "postRunScript": {
@@ -12,7 +12,7 @@
     },
     "revision": 17,
     "runScript": {
-        "fileName": "dynamic_workers::/mod.script@runFn"
+        "fileName": "dynamic_workers_2::/mod.script@runFn"
     },
     "severityAdd": "Warning",
     "severityRemove": "Warning",
